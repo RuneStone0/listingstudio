@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A listing worth reading</title>
-<meta name="description" content="A page for every home: the details buyers actually ask about, free of ads, and still useful after the sale.">
+<meta name="description" content="A premium page for every home, built with the seller and the agent, handed to the new owner at closing, and kept for as long as they own the house.">
 <style>
   :root{
     --ink:#161513; --ink-soft:#3f3b34; --mute:#6c665c;
@@ -40,6 +40,14 @@
   .body{font-size:17.5px;color:var(--ink-soft);max-width:58ch}
   .band .body{color:#c8c1b4}
 
+  .steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+  .steps li{padding-top:24px;border-top:2px solid var(--ink)}
+  .steps .num{display:block;font-family:var(--serif);font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .steps strong{display:block;font-family:var(--serif);font-size:24px;font-weight:400;line-height:1.2;margin-bottom:10px}
+  .steps p{margin:0;font-size:16.5px;line-height:1.6;color:var(--ink-soft)}
+  .free{display:inline-block;margin-top:26px;padding:14px 20px;border:1px solid #403a30;font-size:15.5px;line-height:1.5;color:#e8e2d4;max-width:56ch}
+  .free b{color:#f4f0e6;font-weight:600}
+
   .page-list{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
   .page-list li{padding:22px 0;border-top:1px solid var(--line)}
   .page-list strong{display:block;font-family:var(--serif);font-size:21px;font-weight:400;margin-bottom:6px}
@@ -65,7 +73,8 @@
   footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
   .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 
-  @media (max-width:780px){
+  @media (max-width:820px){
+    .steps{grid-template-columns:1fr;gap:26px}
     .page-list,.two,.agent{grid-template-columns:1fr}
     .page-list{gap:0}
     .agent{gap:30px}
@@ -80,7 +89,7 @@
 
 <div class="hero"><div class="wrap">
   <h1>A listing worth reading.</h1>
-  <p class="lede">Every house has more to say than nine photographs and a floor plan. We build a page for each one: the details buyers actually ask about, free of ads, and still worth keeping after the sale.</p>
+  <p class="lede">A premium page for one home, designed for that house, built with the seller and the agent, and handed to the new owner at closing. It keeps working for as long as they own the place.</p>
   <div class="cta">
     <a class="btn" href="https://runestone0.github.io/moonlit-path/">See it on a real house</a>
     <span class="under">The house it was built for: 16513 Moonlit Path, Manor, Texas</span>
@@ -88,7 +97,29 @@
 </div></div>
 
 <section class="cream"><div class="wrap">
-  <p class="kicker">The listing</p>
+  <p class="kicker">What this is</p>
+  <h2>Three steps, and the third one is the point.</h2>
+  <ol class="steps">
+    <li>
+      <span class="num">One</span>
+      <strong>We build the listing.</strong>
+      <p>A premium page for one house, designed for it rather than poured from a template. The agent and the seller both add to it, so the details get better as it goes.</p>
+    </li>
+    <li>
+      <span class="num">Two</span>
+      <strong>We hand it over.</strong>
+      <p>When the house sells, the page goes to the new owner. Not archived, not deleted. Theirs from the day they get the keys.</p>
+    </li>
+    <li>
+      <span class="num">Three</span>
+      <strong>It stays with the house.</strong>
+      <p>Paint colours, floor plans, the electrical, the plumber who answers. Everything about the home in one place, for as long as they own it.</p>
+    </li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <p class="kicker">On the page</p>
   <h2>What people want to know, and almost never get told.</h2>
   <p class="body">Most listings answer one question, what does it look like, and leave the expensive questions to a phone call. We put the answers on the page, in numbers that can be checked.</p>
   <ul class="page-list">
@@ -104,8 +135,9 @@
 <section class="band"><div class="wrap">
   <p class="kicker">After the sale</p>
   <h2>It does not end at closing.</h2>
-  <p class="body">A listing usually disappears the week the house sells, and everything known about the house goes with it. Here the buyer keeps the page, privately: paint colours and which bulb goes where, the floor plan and the electrical, how the sprinklers work, the plumber who actually answers.</p>
-  <p class="body">A house manual, instead of a drawer of receipts. Private to the owner, not indexed, not public, not sold.</p>
+  <p class="body">A listing usually disappears the week the house sells, and everything known about the house goes with it. Here the new owner keeps the page: paint colours and which bulb goes where, the floor plan and the electrical, how the sprinklers work, the plumber who actually answers.</p>
+  <p class="body">A house manual instead of a drawer of receipts. Private to the owner, not indexed, not public, not sold. It passes from one owner to the next, and it is there when they need it.</p>
+  <div class="free">Free to the owner, and it stays free. <b>Built and kept up by the buyer, the seller and the agent together.</b></div>
   <div class="two">
     <figure>
       <img src="demo.jpg" alt="The Moonlit Path page on a laptop">
